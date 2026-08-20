@@ -17,8 +17,10 @@ flutter:
         pluginClass: FlutterTtsPlugin
       ios:
         pluginClass: FlutterTtsPlugin
+        swiftPackageManifest: Package.swift
       macos:
         pluginClass: FlutterTtsPlugin
+        swiftPackageManifest: Package.swift
       windows:
         pluginClass: FlutterTtsPlugin
         supportedVariants:
