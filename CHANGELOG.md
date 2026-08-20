@@ -1,5 +1,11 @@
 # ChangeLog
 
+## 4.2.6
+
+### Features
+
+- **iOS/macOS:** Added Swift Package Manager (SPM) support. The iOS plugin was migrated to 100% Swift (the Objective-C shim was removed) since SPM does not support mixed-language targets.
+
 ## 4.2.5
 
 ### Fixes

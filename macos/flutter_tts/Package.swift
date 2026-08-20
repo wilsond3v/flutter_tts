@@ -6,28 +6,20 @@ import PackageDescription
 let package = Package(
     name: "flutter_tts",
     platforms: [
-        .iOS("12.0"),
         .macOS("10.15")
     ],
     products: [
         .library(name: "flutter-tts", targets: ["flutter_tts"])
     ],
-    dependencies: [],
+    dependencies: [
+        .package(name: "FlutterFramework", path: "../FlutterFramework")
+    ],
     targets: [
         .target(
             name: "flutter_tts",
-            dependencies: [],
-            path: "ios",
-            exclude: [
-                "flutter_tts.podspec"
-            ],
-            sources: [
-                "Classes"
-            ],
-            resources: [
-                .process("Assets")
-            ],
-            publicHeadersPath: "Classes"
+            dependencies: [
+                .product(name: "FlutterFramework", package: "FlutterFramework")
+            ]
         )
     ]
 )

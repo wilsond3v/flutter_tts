@@ -6,9 +6,11 @@
 *.swp
 .DS_Store
 .atom/
+.build/
 .buildlog/
 .history
 .project
+.swiftpm/
 .svn/
 bin/
 
@@ -89,4 +91,6 @@ unlinked_spec.ds
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 example/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/Packages/
+**/macos/Flutter/ephemeral/Packages/
 **/flutter/generated_plugin*
